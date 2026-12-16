@@ -8,6 +8,3 @@ I design and build websites for small businesses: shops, studios and repair work
 HTML, CSS, JavaScript, React, TypeScript, Python (Flask)
 
 
-## Contact
-
-rajibalhawari90@gmail.com
